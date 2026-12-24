@@ -1,0 +1,15 @@
+#EXTM3U
+# Every channel, one stream each. [IR] needs an Iranian IP address.
+# generated 2026-12-21 11:46 UTC by shayanline/iptv-iran
+#EXTINF:-1 tvg-id="IRIB1.ir" tvg-name="IRIB TV1" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRIB1.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="SD",IRIB TV1 | شبکه یک
+https://live-aburayhan1108.telewebion.ir/ek/tv1/live/480p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/tv1/live/720p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/tv1/live/1080p/index.m3u8
+
+#EXTINF:-1 tvg-id="IRIB2.ir" tvg-name="IRIB TV2" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRIB2.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="SD",IRIB TV2 | شبکه دو
+https://live-aburayhan1111.telewebion.ir/ek/tv2/live/480p/index.m3u8
+https://live-aburayhan1111.telewebion.ir/ek/tv2/live/720p/index.m3u8
+https://live-aburayhan1111.telewebion.ir/ek/tv2/live/1080p/index.m3u8
+
+#EXTINF:-1 tvg-id="IRIB3.ir" tvg-name="IRIB TV3" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRIB3.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="SD",IRIB TV3 | شبکه سه
+https://live-aburayhan1112.telewebion.ir/ek/tv3/live/480p/index.m3u8
