@@ -124,7 +124,16 @@ https://live-aburayhan1109.telewebion.ir/ek/sport2/live/480p/index.m3u8
 https://live-aburayhan1109.telewebion.ir/ek/sport2/live/720p/index.m3u8
 https://ncdn.telewebion.ir/sport2/live/playlist.m3u8
 
+
 #EXTINF:-1 tvg-id="TelewebionSport3.ir" tvg-name="Telewebion Sport 3" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/TelewebionSport3.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",Telewebion Sport 3 | تلوبیون ورزشی ۳
 https://live-aburayhan1101.telewebion.ir/ek/sport3/live/480p/index.m3u8
 https://live-aburayhan1101.telewebion.ir/ek/sport3/live/720p/index.m3u8
 https://ncdn.telewebion.ir/sport3/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FX2.ir" tvg-name="FX 2" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/FX2.ir.png" group-title="Satellite · Children | ماهواره‌ای · کودک" tvg-language="per" tvg-quality="SD",FX 2 | اف‌ایکس ۲
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PersianaJunior.fr" tvg-name="Persiana Junior" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaJunior.fr.png" group-title="Satellite · Children | ماهواره‌ای · کودک" tvg-language="per" tvg-quality="SD",Persiana Junior | پرشیانا کودک
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PooyaTV.ir" tvg-name="IRIB Pooya" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PooyaTV.ir.png" group-title="Satellite · Children | ماهواره‌ای · کودک" tvg-language="per" tvg-quality="FHD",IRIB Pooya  | شبکه پویا 
+https://live-aburayhan1112.telewebion.ir/ek/pooya/live/480p/index.m3u8
+https://live-aburayhan1112.telewebion.ir/ek/pooya/live/720p/index.m3u8
