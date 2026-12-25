@@ -105,23 +105,62 @@ https://live.presstv.co.uk/hls/ifilmar_3_482/index.m3u8
 https://live.presstv.co.uk/hls/ifilmen_4_482/index.m3u8
 https://live.presstv.co.uk/hls/ifilmen_3_482/index.m3u8
 
-#EXTINF:-1 tvg-id="IRIB3.ir" tvg-name="IRIB TV3" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRIB3.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="SD",IRIB TV3 | شبکه سه
+#EXTINF:-1 tvg-id="IRIB3.ir" tvg-name="IRIB TV3" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRIB3.ir.png" group-title="Iran · Sports" tvg-language="per" tvg-quality="SD",IRIB TV3 | شبکه سه
 https://live-aburayhan1112.telewebion.ir/ek/tv3/live/480p/index.m3u8
 https://live-aburayhan1112.telewebion.ir/ek/tv3/live/720p/index.m3u8
 
-#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title="Iran · Sports" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
 https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
 https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
 
-#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title="Iran · Sports" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
 https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
 https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
 
-#EXTINF:-1 tvg-id="BeinSport1 ENG" tvg-name="BeinSport1 ENG" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_ENGLISH_Digital_Mono.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+#EXTINF:-1 tvg-id="BeinSport1 ENG" tvg-name="BeinSport1 ENG" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_ENGLISH_Digital_Mono.png" group-title="Iran · Sports" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
 http://stream.woodfencepods.com/pdf/IC0gRg9bSFNxbAsWZmkLFRZASWV7fGgncCxhWANNAAoFGXFhZ3E/index.m3u8?token==
 
-#EXTINF:-1 tvg-id="BeinSport2 ENG" tvg-name="BeinSport2 ENG" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_ENGLISH_Digital_Mono.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+#EXTINF:-1 tvg-id="BeinSport2 ENG" tvg-name="BeinSport2 ENG" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_ENGLISH_Digital_Mono.png" group-title="Iran · Sports" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
 http://stream.woodfencepods.com/pdf/IC0gRg9bSFNxbAsWZmkLFRZASWV7fGhtI286DlZABSoPaB1uGHE/index.m3u8?token==
+
+#EXTINF:0 CUID="317534" tvg-name="CA-S: TSN 1" tvg-id="tsn1.ca" tvg-logo="https://logo.m3uassets.com/tsn1.png" group-title="Uk Sports",CA-S: TSN 1
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1018612
+#EXTINF:0 CUID="317535" tvg-name="CA-S: TSN 2" tvg-id="tsn2.ca" tvg-logo="https://logo.m3uassets.com/tsn2.png" group-title="Uk Sports",CA-S: TSN 2
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1018613
+#EXTINF:0 CUID="317536" tvg-name="CA-S: TSN 3" tvg-id="tsn3.ca" tvg-logo="https://logo.m3uassets.com/tsn3.png" group-title="Uk Sports",CA-S: TSN 3
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1018614
+#EXTINF:0 CUID="317537" tvg-name="CA-S: TSN 4" tvg-id="tsn4.ca" tvg-logo="https://logo.m3uassets.com/tsn4.png" group-title="Uk Sports",CA-S: TSN 4
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1018615
+#EXTINF:0 CUID="317538" tvg-name="CA-S: TSN 5" tvg-id="tsn5.ca" tvg-logo="https://logo.m3uassets.com/tsn5.png" group-title="Uk Sports",CA-S: TSN 5
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1018616
+#EXTINF:0 CUID="332706" tvg-name="UK-S: TNT SPORTS 1 HD" tvg-id="tntsports1.uk" tvg-logo="https://logo.m3uassets.com/tntsports1.png" group-title="Uk Sports",UK-S: TNT SPORTS 1 HD
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000900
+#EXTINF:0 CUID="332707" tvg-name="UK-S: TNT SPORTS 2 HD" tvg-id="tntsports2.uk" tvg-logo="https://logo.m3uassets.com/tntsports2.png" group-title="Uk Sports",UK-S: TNT SPORTS 2 HD
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000899
+#EXTINF:0 CUID="332708" tvg-name="UK-S: TNT SPORTS 3 HD" tvg-id="tntsports3.uk" tvg-logo="https://logo.m3uassets.com/tntsports.png" group-title="Uk Sports",UK-S: TNT SPORTS 3 HD
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000898
+#EXTINF:0 CUID="332709" tvg-name="UK-S: SKY SPORTS ACTION HD" tvg-id="skysportsaction.uk" tvg-logo="https://logo.m3uassets.com/skysportsaction.png" group-title="Uk Sports",UK-S: SKY SPORTS ACTION HD
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000733
+#EXTINF:0 CUID="332710" tvg-name="UK-S: SKY SPORTS F1 HEVC" tvg-id="skysportsf1.uk" tvg-logo="https://logo.m3uassets.com/skysportsf1.png" group-title="Uk Sports",UK-S: SKY SPORTS F1 HEVC
+http://user.strmz.cc/wrestleref/5LmctEdUkC/2183144
+#EXTINF:0 CUID="332711" tvg-name="UK-S: SKY SPORTS FOOTBALL HEVC" tvg-id="skysportsfootball.uk" tvg-logo="https://logo.m3uassets.com/skysportsfootball.png" group-title="Uk Sports",UK-S: SKY SPORTS FOOTBALL HEVC
+http://user.strmz.cc/wrestleref/5LmctEdUkC/2183145
+#EXTINF:0 CUID="332712" tvg-name="UK-S: SKY SPORTS GOLF" tvg-id="skysportsgolf.uk" tvg-logo="https://logo.m3uassets.com/skysportsgolf.png" group-title="Uk Sports",UK-S: SKY SPORTS GOLF
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000728
+#EXTINF:0 CUID="332713" tvg-name="UK-S: SKY SPORTS GOLF HEVC" tvg-id="skysportsgolf.uk" tvg-logo="https://logo.m3uassets.com/skysportsgolf.png" group-title="Uk Sports",UK-S: SKY SPORTS GOLF HEVC
+http://user.strmz.cc/wrestleref/5LmctEdUkC/2183146
+#EXTINF:0 CUID="332714" tvg-name="UK-S: SKY SPORTS MAIN EVENT HD" tvg-id="skysportmainevent.uk" tvg-logo="https://logo.m3uassets.com/skysportsmainevent.png" group-title="Uk Sports",UK-S: SKY SPORTS MAIN EVENT HD
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000727
+#EXTINF:0 CUID="332715" tvg-name="UK-S: SKY SPORTS MIX" tvg-id="skysportsmix.uk" tvg-logo="https://logo.m3uassets.com/skysportsmix.png" group-title="Uk Sports",UK-S: SKY SPORTS MIX
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000724
+#EXTINF:0 CUID="332716" tvg-name="UK-S: SKY SPORTS NEWS HD" tvg-id="skysportsnews.uk" tvg-logo="https://logo.m3uassets.com/skysportsnews.png" group-title="Uk Sports",UK-S: SKY SPORTS NEWS HD
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000723
+#EXTINF:0 CUID="332717" tvg-name="UK-S: SKY SPORTS NFL" tvg-id="skysportsnfl.uk" tvg-logo="https://logo.m3uassets.com/skysportsnfl.png" group-title="Uk Sports",UK-S: SKY SPORTS NFL
+http://user.strmz.cc/wrestleref/5LmctEdUkC/2180487
+#EXTINF:0 CUID="332718" tvg-name="UK-S: SKY SPORTS PREMIER LEAGUE" tvg-id="skysportspremierleague.uk" tvg-logo="https://logo.m3uassets.com/skysportspremierleague.png" group-title="Uk Sports",UK-S: SKY SPORTS PREMIER LEAGUE
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000725
+#EXTINF:0 CUID="332719" tvg-name="UK-S: SKY SPORTS RACING" tvg-id="skysportsracing.uk" tvg-logo="https://logo.m3uassets.com/skysportsracing.png" group-title="Uk Sports",UK-S: SKY SPORTS RACING
+http://user.strmz.cc/wrestleref/5LmctEdUkC/1000937
 
 #EXTINF:-1 tvg-id="TelewebionSport1.ir" tvg-name="Telewebion Sport 1" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/TelewebionSport1.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",Telewebion Sport 1 | تلوبیون ورزشی ۱
 https://live-aburayhan1106.telewebion.ir/ek/sport1/live/480p/index.m3u8
