@@ -18,13 +18,23 @@ https://live-aburayhan1112.telewebion.ir/ek/tv3/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB TV4" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRIB4.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="SD",IRIB TV4 | شبکه چهار
 https://live-aburayhan1109.telewebion.ir/ek/tv4/live/576p/index.m3u8
+https://live-aburayhan1109.telewebion.ir/ek/tv4/live/720p/index.m3u8
 
 #EXTINF:-1 tvg-id="TehranTV.ir" tvg-name="IRIB TV5 (Tehran)" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/TehranTV.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="FHD",IRIB TV5 (Tehran) | شبکه پنج (تهران)
 https://live-aburayhan1108.telewebion.ir/ek/tehran/live/480p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/tehran/live/720p/index.m3u8
 
 #EXTINF:-1 tvg-id="iFilmPersian.ir" tvg-name="iFilm" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/iFilmPersian.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="SD",iFilm | آی‌فیلم
 https://live-aburayhan1113.telewebion.ir/ek/ifilm/live/480p/index.m3u8
 https://live-aburayhan1113.telewebion.ir/ek/ifilm/live/720p/index.m3u8
+
+#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
+
+#EXTINF:-1 tvg-id="IRINN.ir" tvg-name="IRINN" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRINN.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="FHD",IRINN | شبکه خبر
+https://live-aburayhan1111.telewebion.ir/ek/irinn/live/480p/index.m3u8
+https://live-aburayhan1111.telewebion.ir/ek/irinn/live/720p/index.m3u8
 
 #EXTINF:-1 tvg-id="AmouzeshTV.ir" tvg-name="IRIB Amoozesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/AmouzeshTV.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="SD",IRIB Amoozesh | شبکه آموزش
 https://live-aburayhan1103.telewebion.ir/ek/amouzesh/live/576p/index.m3u8
@@ -73,14 +83,24 @@ https://live-aburayhan1104.telewebion.ir/ek/faratar/live/2160p/index.m3u8
 https://live-aburayhan1104.telewebion.ir/ek/faratar/live/720p/index.m3u8
 https://live-aburayhan1104.telewebion.ir/ek/faratar/live/480p/index.m3u8
 
-#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
-https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
-https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
-
-#EXTINF:-1 tvg-id="IRINN.ir" tvg-name="IRINN" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRINN.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="FHD",IRINN | شبکه خبر
-https://live-aburayhan1111.telewebion.ir/ek/irinn/live/480p/index.m3u8
-https://live-aburayhan1111.telewebion.ir/ek/irinn/live/720p/index.m3u8
-
 #EXTINF:-1 tvg-id="IRINN2.ir" tvg-name="IRINN 2" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IRINN2.ir.png" group-title=" شبکه‌های سراسری سیما" tvg-language="per" tvg-quality="FHD",IRINN 2 | شبکه خبر ۲
 https://live-aburayhan1112.telewebion.ir/ek/irinn2/live/480p/index.m3u8
 https://live-aburayhan1112.telewebion.ir/ek/irinn2/live/720p/index.m3u8
+
+#EXTINF:-1 tvg-id="BoushehrTV.ir" tvg-name="Bushehr" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/BoushehrTV.ir.png" group-title="IRIB Provincial Networks | شبکه‌های استانی" tvg-language="per" tvg-quality="SD",Bushehr | شبکه بوشهر
+https://live-aburayhan1109.telewebion.ir/ek/bushehr/live/576p/index.m3u8
+
+#EXTINF:-1 tvg-id="KhozestanTV.ir" tvg-name="Khuzestan" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/KhozestanTV.ir.png" group-title="IRIB Provincial Networks | شبکه‌های استانی" tvg-language="per" tvg-quality="SD",Khuzestan | شبکه خوزستان
+https://live-aburayhan1109.telewebion.ir/ek/khoozestan/live/576p/index.m3u8
+
+#EXTINF:-1 tvg-id="iFilm2.ir" tvg-name="iFilm 2" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/iFilm2.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="per" tvg-quality="SD",iFilm 2 | آی‌فیلم ۲
+https://live.presstv.co.uk/hls/ifilm2_4_482/index.m3u8
+https://live.presstv.co.uk/hls/ifilm2_3_482/index.m3u8
+
+#EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="iFilm Arabic" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/iFilmArabic.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="ara" tvg-quality="SD",iFilm Arabic | آی‌فیلم عربی
+https://live.presstv.co.uk/hls/ifilmar_4_482/index.m3u8
+https://live.presstv.co.uk/hls/ifilmar_3_482/index.m3u8
+
+#EXTINF:-1 tvg-id="iFilmEnglish.ir" tvg-name="iFilm English" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/iFilmEnglish.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="eng" tvg-quality="SD",iFilm English | آی‌فیلم انگلیسی
+https://live.presstv.co.uk/hls/ifilmen_4_482/index.m3u8
+https://live.presstv.co.uk/hls/ifilmen_3_482/index.m3u8
