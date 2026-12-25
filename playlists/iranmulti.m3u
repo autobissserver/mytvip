@@ -113,6 +113,16 @@ https://live-aburayhan1112.telewebion.ir/ek/tv3/live/720p/index.m3u8
 https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
 https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
 
+#EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VarzeshTV.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
+
+#EXTINF:-1 tvg-id="BeinSport1 ENG" tvg-name="BeinSport1 ENG" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_ENGLISH_Digital_Mono.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+http://stream.woodfencepods.com/pdf/IC0gRg9bSFNxbAsWZmkLFRZASWV7fGgncCxhWANNAAoFGXFhZ3E/index.m3u8?token==
+
+#EXTINF:-1 tvg-id="BeinSport2 ENG" tvg-name="BeinSport2 ENG" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_ENGLISH_Digital_Mono.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",IRIB Varzesh | شبکه ورزش
+http://stream.woodfencepods.com/pdf/IC0gRg9bSFNxbAsWZmkLFRZASWV7fGhtI286DlZABSoPaB1uGHE/index.m3u8?token==
+
 #EXTINF:-1 tvg-id="TelewebionSport1.ir" tvg-name="Telewebion Sport 1" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/TelewebionSport1.ir.png" group-title="Satellite · Sports | ماهواره‌ای · ورزش" tvg-language="per" tvg-quality="FHD",Telewebion Sport 1 | تلوبیون ورزشی ۱
 https://live-aburayhan1106.telewebion.ir/ek/sport1/live/480p/index.m3u8
 https://live-aburayhan1106.telewebion.ir/ek/sport1/live/720p/index.m3u8
